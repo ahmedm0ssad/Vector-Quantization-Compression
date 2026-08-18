@@ -1,5 +1,7 @@
 # Vector Quantization Image Compression System
 
+[![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)](https://www.java.com/)
+
 Lossy image compression using **LBG + K-means** vector quantization, implemented in **Java** with configurable block sizes.
 
 ## Overview
@@ -37,3 +39,12 @@ javac src/**/*.java
 ```
 
 Requires a Java JDK.
+
+---
+
+## Author
+
+**Ahmed Mossad** — Data Science & AI, Zewail City
+
+- GitHub: [@ahmedm0ssad](https://github.com/ahmedm0ssad)
+- LinkedIn: [Ahmed Mossad](https://linkedin.com/in/ahmed-mossad-4528202b2)
